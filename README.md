@@ -1,6 +1,6 @@
-# Simple BLAKE2 Python Implementation
+# Simple BLAKE2 Hash Function (Python)
 
-A simple, pure Python implementation of the BLAKE2b and BLAKE2s cryptographic hash functions (RFC 7693), created for the Security & Cryptography academic course at the Faculty of Computers and Informatics, Suez Canal University (SCU). The core logic relies only on Python's built-in `struct` module for byte packing and unpacking.
+A simple, pure Python implementation of the BLAKE2b and BLAKE2s cryptographic hash functions (RFC 7693), created for the Security & Cryptography academic course to demonstrate how the algorithm works under the hood. The core logic relies only on Python's built-in `struct` module for byte packing and unpacking.
 
 ## Project Structure
 
